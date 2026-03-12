@@ -1,0 +1,8 @@
+#!/usr/bin/env node
+/**
+ * Decision Recorder CLI
+ * 决策记录器命令行工具
+ */
+
+const { runCLI } = require('../cli');
+runCLI();
